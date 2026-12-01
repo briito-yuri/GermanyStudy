@@ -1,0 +1,1239 @@
+[
+  {
+    "id": "p1-00-alfabeto-completo",
+    "parte": 1,
+    "cat": "Alfabeto (A–Z, Ä, Ö, Ü, ß)",
+    "text": "Ah, Beh, Zeh, Deh, Eh, Eff, Geh, Ha, Ih, Jott, Ka, Ell, Emm, Enn, Oh, Peh, Kuh, Err, Ess, Teh, Uh, Vau, Weh, Ix, Ypsilon, Zett. Äh, Öh, Üh, Eszett.",
+    "legenda": "Alfabeto alemão completo (26 letras + Ä, Ö, Ü, ß)",
+    "voice": "Seraphina HD",
+    "file": "p1-00-alfabeto-completo.mp3",
+    "bytes": 100944,
+    "keys": []
+  },
+  {
+    "id": "p1-01-alfabeto-umlaute",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "Äh, Öh, Üh, Eszett. Käse, Mädchen, schön, hören, fünf, über, Tür, Straße, groß, heißen.",
+    "legenda": "Umlaute (Ä, Ö, Ü) e Eszett (ß)",
+    "voice": "Seraphina HD",
+    "file": "p1-01-alfabeto-umlaute.mp3",
+    "bytes": 65376,
+    "keys": [
+      "Käse",
+      "Mädchen",
+      "schön",
+      "hören",
+      "fünf",
+      "über",
+      "Tür",
+      "Straße",
+      "groß",
+      "heißen"
+    ]
+  },
+  {
+    "id": "p1-02-vogais-longas-curtas",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "Miete, Mitte. Staat, Stadt. Ofen, offen. Hüte, Hütte.",
+    "legenda": "Pares mínimos: vogal longa vs. curta",
+    "voice": "Florian HD",
+    "file": "p1-02-vogais-longas-curtas.mp3",
+    "bytes": 45648,
+    "keys": [
+      "Miete",
+      "Mitte",
+      "Staat",
+      "Stadt",
+      "Ofen",
+      "offen",
+      "Hüte",
+      "Hütte"
+    ]
+  },
+  {
+    "id": "p1-03-ich-laut",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "ich, nicht, Milch, Licht, Bücher, sprechen, richtig.",
+    "legenda": "ich-Laut [ç] após vogais anteriores e consoantes",
+    "voice": "Seraphina HD",
+    "file": "p1-03-ich-laut.mp3",
+    "bytes": 32976,
+    "keys": [
+      "ich",
+      "nicht",
+      "Milch",
+      "Licht",
+      "Bücher",
+      "sprechen",
+      "richtig"
+    ]
+  },
+  {
+    "id": "p1-04-ach-laut",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "Buch, machen, Nacht, doch, auch, Sprache, acht.",
+    "legenda": "ach-Laut [x] após a, o, u, au",
+    "voice": "Florian HD",
+    "file": "p1-04-ach-laut.mp3",
+    "bytes": 27072,
+    "keys": [
+      "Buch",
+      "machen",
+      "Nacht",
+      "doch",
+      "auch",
+      "Sprache",
+      "acht"
+    ]
+  },
+  {
+    "id": "p1-05-ditongos",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "Wein, Wien. mein, Bier. Euro, Häuser, Deutsch, heute. Haus, Frau.",
+    "legenda": "Ditongos ei [aɪ̯], ie [iː], eu/äu [ɔʏ̯], au [aʊ̯]",
+    "voice": "Seraphina HD",
+    "file": "p1-05-ditongos.mp3",
+    "bytes": 57744,
+    "keys": [
+      "Wein",
+      "Wien",
+      "Euro",
+      "Häuser",
+      "Deutsch",
+      "heute",
+      "Haus",
+      "Frau"
+    ]
+  },
+  {
+    "id": "p1-06-st-sp-z-vw",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "Straße, Student, spielen, sprechen. Zeit, Zug, Katze. Vater, Vogel, Wasser, Welt.",
+    "legenda": "st/sp [ʃt/ʃp], z/tz [ts], v [f] e w [v]",
+    "voice": "Florian HD",
+    "file": "p1-06-st-sp-z-vw.mp3",
+    "bytes": 57168,
+    "keys": [
+      "Student",
+      "spielen",
+      "Zeit",
+      "Zug",
+      "Katze",
+      "Vater",
+      "Vogel",
+      "Wasser",
+      "Welt"
+    ]
+  },
+  {
+    "id": "p1-07-auslautverhaertung",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "Tag, Tage. Kind, Kinder. ab, geben. Zug, Züge.",
+    "legenda": "Auslautverhärtung (ensurdecimento final: b/d/g → p/t/k)",
+    "voice": "Seraphina HD",
+    "file": "p1-07-auslautverhaertung.mp3",
+    "bytes": 47520,
+    "keys": [
+      "Tag",
+      "Tage",
+      "Kind",
+      "Kinder",
+      "geben",
+      "Züge"
+    ]
+  },
+  {
+    "id": "p1-08-r-alemao",
+    "parte": 1,
+    "cat": "Fonologia & Umlaute",
+    "text": "rot, Reise, Brot, fragen. Lehrer, Mutter, vier, Uhr, Berlin.",
+    "legenda": "O R alemão: uvular no início vs. vocalizado [ɐ] no fim",
+    "voice": "Florian HD",
+    "file": "p1-08-r-alemao.mp3",
+    "bytes": 43200,
+    "keys": [
+      "rot",
+      "Reise",
+      "Brot",
+      "fragen",
+      "Lehrer",
+      "Mutter",
+      "Uhr",
+      "Berlin"
+    ]
+  },
+  {
+    "id": "p1-09-numeros-0-12",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf.",
+    "legenda": "Números de 0 a 12",
+    "voice": "Seraphina HD",
+    "file": "p1-09-numeros-0-12.mp3",
+    "bytes": 58320,
+    "keys": [
+      "null",
+      "eins",
+      "zwei",
+      "drei",
+      "vier",
+      "fünf",
+      "sechs",
+      "sieben",
+      "acht",
+      "neun",
+      "zehn",
+      "elf",
+      "zwölf"
+    ]
+  },
+  {
+    "id": "p1-10-numeros-dezenas",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "einundzwanzig, dreißig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, hundert.",
+    "legenda": "Dezenas e inversão unidade-dezena (einundzwanzig)",
+    "voice": "Florian HD",
+    "file": "p1-10-numeros-dezenas.mp3",
+    "bytes": 47664,
+    "keys": [
+      "einundzwanzig",
+      "dreißig",
+      "vierzig",
+      "fünfzig",
+      "sechzig",
+      "siebzig",
+      "achtzig",
+      "neunzig",
+      "hundert"
+    ]
+  },
+  {
+    "id": "p1-11-dias-semana",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag.",
+    "legenda": "Dias da semana",
+    "voice": "Seraphina HD",
+    "file": "p1-11-dias-semana.mp3",
+    "bytes": 42912,
+    "keys": [
+      "Montag",
+      "Dienstag",
+      "Mittwoch",
+      "Donnerstag",
+      "Freitag",
+      "Samstag",
+      "Sonntag"
+    ]
+  },
+  {
+    "id": "p1-12-horas",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "Wie spät ist es? Es ist acht Uhr. Es ist Viertel nach drei. Es ist halb vier. Es ist Viertel vor vier.",
+    "legenda": "Horas em alemão (atenção: halb vier = 3h30!)",
+    "voice": "Florian HD",
+    "file": "p1-12-horas.mp3",
+    "bytes": 61776,
+    "keys": [
+      "Wie spät ist es?",
+      "Es ist acht Uhr.",
+      "Es ist Viertel nach drei.",
+      "Es ist halb vier.",
+      "Es ist Viertel vor vier."
+    ]
+  },
+  {
+    "id": "p1-13-cumprimentos-sie",
+    "parte": 1,
+    "cat": "Cumprimentos & Apresentação",
+    "text": "Guten Morgen! Guten Tag! Guten Abend! Wie heißen Sie? Woher kommen Sie? Auf Wiedersehen!",
+    "legenda": "Cumprimentos formais (Sie)",
+    "voice": "Seraphina HD",
+    "file": "p1-13-cumprimentos-sie.mp3",
+    "bytes": 68112,
+    "keys": [
+      "Guten Morgen!",
+      "Guten Tag!",
+      "Guten Abend!",
+      "Wie heißen Sie?",
+      "Woher kommen Sie?",
+      "Auf Wiedersehen!"
+    ]
+  },
+  {
+    "id": "p1-14-cumprimentos-du",
+    "parte": 1,
+    "cat": "Cumprimentos & Apresentação",
+    "text": "Hallo! Moin! Wie heißt du? Wie geht es dir? Mir geht es gut, danke. Tschüss!",
+    "legenda": "Cumprimentos informais (du)",
+    "voice": "Florian HD",
+    "file": "p1-14-cumprimentos-du.mp3",
+    "bytes": 60912,
+    "keys": [
+      "Hallo!",
+      "Moin!",
+      "Wie heißt du?",
+      "Wie geht es dir?",
+      "Mir geht es gut, danke.",
+      "Tschüss!"
+    ]
+  },
+  {
+    "id": "p1-15-artigos-der-die-das",
+    "parte": 1,
+    "cat": "Artigos & Gêneros (der/die/das)",
+    "text": "der Mann, der Tisch, der Kaffee. die Frau, die Lampe, die Sprache. das Kind, das Buch, das Wasser. die Kinder, die Bücher.",
+    "legenda": "Os 3 gêneros no Nominativo + plural (die)",
+    "voice": "Seraphina HD",
+    "file": "p1-15-artigos-der-die-das.mp3",
+    "bytes": 75312,
+    "keys": [
+      "der Mann",
+      "der Tisch",
+      "der Kaffee",
+      "die Frau",
+      "die Lampe",
+      "die Sprache",
+      "das Kind",
+      "das Buch",
+      "das Wasser",
+      "die Kinder",
+      "die Bücher"
+    ]
+  },
+  {
+    "id": "p1-16-sein-presente",
+    "parte": 1,
+    "cat": "Verbos sein & haben",
+    "text": "ich bin, du bist, er ist, sie ist, es ist, wir sind, ihr seid, sie sind, Sie sind.",
+    "legenda": "Conjugação de sein (ser/estar) no presente",
+    "voice": "Florian HD",
+    "file": "p1-16-sein-presente.mp3",
+    "bytes": 39456,
+    "keys": [
+      "ich bin",
+      "du bist",
+      "er ist",
+      "wir sind",
+      "ihr seid"
+    ]
+  },
+  {
+    "id": "p1-17-haben-presente",
+    "parte": 1,
+    "cat": "Verbos sein & haben",
+    "text": "ich habe, du hast, er hat, sie hat, es hat, wir haben, ihr habt, sie haben, Sie haben.",
+    "legenda": "Conjugação de haben (ter) no presente",
+    "voice": "Seraphina HD",
+    "file": "p1-17-haben-presente.mp3",
+    "bytes": 47376,
+    "keys": [
+      "ich habe",
+      "du hast",
+      "er hat",
+      "wir haben",
+      "ihr habt"
+    ]
+  },
+  {
+    "id": "p1-18-frases-sobrevivencia",
+    "parte": 1,
+    "cat": "Sobrevivência & Sala de Aula",
+    "text": "Entschuldigung, können Sie das bitte wiederholen? Ich spreche noch nicht gut Deutsch. Wie sagt man das auf Deutsch? Was bedeutet das?",
+    "legenda": "Frases essenciais de sobrevivência e sala de aula",
+    "voice": "Florian HD",
+    "file": "p1-18-frases-sobrevivencia.mp3",
+    "bytes": 63648,
+    "keys": [
+      "Entschuldigung, können Sie das bitte wiederholen?",
+      "Ich spreche noch nicht gut Deutsch.",
+      "Wie sagt man das auf Deutsch?",
+      "Was bedeutet das?"
+    ]
+  },
+  {
+    "id": "p1-19-dialogo-pre-a1",
+    "parte": 1,
+    "cat": "Diálogo-modelo (2 vozes)",
+    "text": "[F] Guten Tag! Ich heiße Anna. Wie heißen Sie? [M] Guten Tag! Ich heiße Rafael. Ich komme aus Brasilien und lerne Deutsch. [F] Sehr schön! Willkommen in Deutschland, Herr Rafael!",
+    "legenda": "Diálogo-modelo Pré-A1 (apresentação formal em Sie — 2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p1-19-dialogo-pre-a1.mp3",
+    "bytes": 108144,
+    "keys": []
+  },
+  {
+    "id": "p2-01-troca-vocalica",
+    "parte": 2,
+    "cat": "Presente & Troca Vocálica",
+    "text": "sprechen: du sprichst, er spricht. fahren: du fährst, er fährt. lesen: du liest, er liest. sehen: du siehst, er sieht.",
+    "legenda": "Verbos com troca vocálica (e→i, a→ä, e→ie)",
+    "voice": "Seraphina HD",
+    "file": "p2-01-troca-vocalica.mp3",
+    "bytes": 80064,
+    "keys": [
+      "du sprichst",
+      "er spricht",
+      "du fährst",
+      "er fährt",
+      "du liest",
+      "du siehst"
+    ]
+  },
+  {
+    "id": "p2-02-verbos-separaveis",
+    "parte": 2,
+    "cat": "Verbos Separáveis & Satzklammer",
+    "text": "Ich stehe jeden Tag um sieben Uhr auf. Der Zug kommt pünktlich in Berlin an. Wir kaufen am Samstag im Supermarkt ein.",
+    "legenda": "Verbos separáveis: prefixo tônico vai para o fim da frase",
+    "voice": "Florian HD",
+    "file": "p2-02-verbos-separaveis.mp3",
+    "bytes": 55152,
+    "keys": [
+      "Ich stehe jeden Tag um sieben Uhr auf.",
+      "Der Zug kommt pünktlich an."
+    ]
+  },
+  {
+    "id": "p2-03-modais-a1",
+    "parte": 2,
+    "cat": "Verbos Modais (A1)",
+    "text": "Ich kann gut kochen. Ich muss heute lange arbeiten. Ich möchte bitte einen Kaffee bestellen. Darf ich hier sitzen?",
+    "legenda": "Modais (können, müssen, möchten, dürfen) + infinitivo no fim",
+    "voice": "Seraphina HD",
+    "file": "p2-03-modais-a1.mp3",
+    "bytes": 61776,
+    "keys": [
+      "Ich kann gut kochen.",
+      "Ich muss heute lange arbeiten.",
+      "Ich möchte bitte einen Kaffee bestellen.",
+      "Darf ich hier sitzen?"
+    ]
+  },
+  {
+    "id": "p2-04-imperativo",
+    "parte": 2,
+    "cat": "Imperativo (Sie / du / ihr)",
+    "text": "Sprechen Sie bitte langsam! Komm bitte her! Gib mir bitte das Buch! Macht bitte die Aufgabe!",
+    "legenda": "Imperativo formal (Sie) e informal (du / ihr)",
+    "voice": "Florian HD",
+    "file": "p2-04-imperativo.mp3",
+    "bytes": 52848,
+    "keys": [
+      "Sprechen Sie bitte langsam!",
+      "Komm bitte her!",
+      "Gib mir bitte das Buch!"
+    ]
+  },
+  {
+    "id": "p2-05-nominativo-acusativo",
+    "parte": 2,
+    "cat": "Nominativo vs. Acusativo",
+    "text": "Der Tisch ist neu. Ich kaufe den Tisch. Das ist ein Stuhl. Ich brauche einen Stuhl, eine Lampe und ein Buch.",
+    "legenda": "Acusativo: só o masculino muda (der→den, ein→einen)",
+    "voice": "Seraphina HD",
+    "file": "p2-05-nominativo-acusativo.mp3",
+    "bytes": 63648,
+    "keys": [
+      "Der Tisch ist neu.",
+      "Ich kaufe den Tisch.",
+      "Ich brauche einen Stuhl."
+    ]
+  },
+  {
+    "id": "p2-06-es-gibt-kein-nicht",
+    "parte": 2,
+    "cat": "es gibt + Akk. · nicht vs. kein",
+    "text": "Hier gibt es einen Supermarkt. Ich habe keinen Hunger und keine Zeit. Ich wohne nicht in Berlin.",
+    "legenda": "es gibt + Acusativo e negação com kein vs. nicht",
+    "voice": "Florian HD",
+    "file": "p2-06-es-gibt-kein-nicht.mp3",
+    "bytes": 46368,
+    "keys": [
+      "Hier gibt es einen Supermarkt.",
+      "Ich habe keine Zeit.",
+      "Ich wohne nicht in Berlin."
+    ]
+  },
+  {
+    "id": "p2-07-preposicoes-a1",
+    "parte": 2,
+    "cat": "Preposições Locais & Temporais",
+    "text": "Ich komme aus Brasilien. Ich wohne in München. Ich fahre nach Hamburg. Der Kurs beginnt am Montag um neun Uhr im Januar.",
+    "legenda": "aus, in, nach, am, um, im",
+    "voice": "Seraphina HD",
+    "file": "p2-07-preposicoes-a1.mp3",
+    "bytes": 69552,
+    "keys": [
+      "Ich komme aus Brasilien.",
+      "Ich wohne in München.",
+      "Ich fahre nach Hamburg."
+    ]
+  },
+  {
+    "id": "p2-08-perfekt-a1",
+    "parte": 2,
+    "cat": "Perfekt Introdutório (A1)",
+    "text": "Gestern habe ich Deutsch gelernt und eine E-Mail geschrieben. Am Wochenende bin ich nach Köln gefahren.",
+    "legenda": "Perfekt com haben e sein (deslocamento)",
+    "voice": "Florian HD",
+    "file": "p2-08-perfekt-a1.mp3",
+    "bytes": 42480,
+    "keys": [
+      "Gestern habe ich Deutsch gelernt.",
+      "Am Wochenende bin ich nach Köln gefahren."
+    ]
+  },
+  {
+    "id": "p2-09-dialogo-a1-padaria",
+    "parte": 2,
+    "cat": "Diálogo-modelo A1 (2 vozes)",
+    "text": "[F] Guten Morgen! Was darf es sein? [M] Guten Morgen! Ich möchte bitte zwei Brötchen, eine Brezel und einen Kaffee zum Mitnehmen. [F] Gern. Möchten Sie Milch und Zucker dazu? [M] Ja, bitte, mit etwas Milch. Was kostet das zusammen? [F] Das macht zusammen vier Euro fünfzig. Bar oder mit Karte? [M] Mit Karte, bitte. Vielen Dank und einen schönen Tag!",
+    "legenda": "Diálogo na padaria alemã (Bäckerei — A1, 2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p2-09-dialogo-a1-padaria.mp3",
+    "bytes": 193968,
+    "keys": []
+  },
+  {
+    "id": "p3-01-dativo-verbos",
+    "parte": 3,
+    "cat": "Dativo & Verbos de Dativo",
+    "text": "Ich helfe dem Kollegen. Das Buch gefällt mir sehr gut. Ich danke Ihnen herzlich. Gehört der Schlüssel dir?",
+    "legenda": "Dativo completo (dem/der/dem/den -n) e verbos helfen, gefallen, danken, gehören",
+    "voice": "Seraphina HD",
+    "file": "p3-01-dativo-verbos.mp3",
+    "bytes": 60336,
+    "keys": [
+      "Ich helfe dem Kollegen.",
+      "Das Buch gefällt mir.",
+      "Ich danke Ihnen.",
+      "Gehört der Schlüssel dir?"
+    ]
+  },
+  {
+    "id": "p3-02-wechselpraepositionen",
+    "parte": 3,
+    "cat": "Wechselpräpositionen (wo? vs. wohin?)",
+    "text": "Wo liegt das Buch? Das Buch liegt auf dem Tisch. Wohin legst du das Buch? Ich lege das Buch auf den Tisch.",
+    "legenda": "Posição estática (wo? = Dativo) vs. movimento direcional (wohin? = Acusativo)",
+    "voice": "Florian HD",
+    "file": "p3-02-wechselpraepositionen.mp3",
+    "bytes": 55008,
+    "keys": [
+      "Das Buch liegt auf dem Tisch.",
+      "Ich lege das Buch auf den Tisch."
+    ]
+  },
+  {
+    "id": "p3-03-preposicoes-dat-akk",
+    "parte": 3,
+    "cat": "Preposições Fixas (Dat. vs. Akk.)",
+    "text": "Ich fahre mit dem Zug zu meiner Schwester. Das Geschenk ist für meinen Bruder. Ich gehe ohne meinen Regenschirm durch den Park.",
+    "legenda": "mit/zu (+ Dativo) vs. für/ohne/durch (+ Acusativo)",
+    "voice": "Seraphina HD",
+    "file": "p3-03-preposicoes-dat-akk.mp3",
+    "bytes": 60768,
+    "keys": [
+      "Ich fahre mit dem Zug.",
+      "Das Geschenk ist für meinen Bruder."
+    ]
+  },
+  {
+    "id": "p3-04-praeteritum-modais",
+    "parte": 3,
+    "cat": "Präteritum de sein, haben & Modais",
+    "text": "Gestern war ich sehr müde. Ich hatte keine Zeit und musste bis zwanzig Uhr arbeiten. Ich wollte dich anrufen, aber ich konnte nicht.",
+    "legenda": "Passado natural na fala com war, hatte, musste, wollte, konnte",
+    "voice": "Florian HD",
+    "file": "p3-04-praeteritum-modais.mp3",
+    "bytes": 58176,
+    "keys": [
+      "Gestern war ich sehr müde.",
+      "Ich hatte keine Zeit.",
+      "Ich musste bis zwanzig Uhr arbeiten."
+    ]
+  },
+  {
+    "id": "p3-05-reflexivos-a2",
+    "parte": 3,
+    "cat": "Verbos Reflexivos (Akk. vs. Dat.)",
+    "text": "Ich freue mich auf das Wochenende. Ich interessiere mich für Musik. Ich putze mir die Zähne.",
+    "legenda": "Verbos reflexivos: sich freuen auf, sich interessieren für, mir die Zähne putzen",
+    "voice": "Seraphina HD",
+    "file": "p3-05-reflexivos-a2.mp3",
+    "bytes": 48528,
+    "keys": [
+      "Ich freue mich auf das Wochenende.",
+      "Ich interessiere mich für Musik."
+    ]
+  },
+  {
+    "id": "p3-06-comparativo-superlativo",
+    "parte": 3,
+    "cat": "Komparativ & Superlativ",
+    "text": "gut, besser, am besten. viel, mehr, am meisten. gern, lieber, am liebsten. Berlin ist größer als München, aber Hamburg ist genauso schön.",
+    "legenda": "Formas irregulares e comparações (als vs. so … wie)",
+    "voice": "Florian HD",
+    "file": "p3-06-comparativo-superlativo.mp3",
+    "bytes": 76608,
+    "keys": [
+      "gut, besser, am besten",
+      "gern, lieber, am liebsten"
+    ]
+  },
+  {
+    "id": "p3-07-nebensaetze-verbletzt",
+    "parte": 3,
+    "cat": "Subordinadas (Verbletzt)",
+    "text": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. Ich weiß, dass die Grammatik am Anfang schwer ist. Als ich Kind war, wohnte ich in Brasilien. Wenn ich Zeit habe, lese ich gern.",
+    "legenda": "Verbo conjugado no fim: weil, dass, als (passado único) vs. wenn",
+    "voice": "Seraphina HD",
+    "file": "p3-07-nebensaetze-verbletzt.mp3",
+    "bytes": 96336,
+    "keys": [
+      "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+      "Als ich Kind war, wohnte ich in Brasilien."
+    ]
+  },
+  {
+    "id": "p3-08-dialogo-a2-viagem",
+    "parte": 3,
+    "cat": "Diálogo-modelo A2 (2 vozes)",
+    "text": "[M] Entschuldigung! Hat der ICE nach Frankfurt Verspätung? [F] Ja, leider etwa zwanzig Minuten, weil es auf der Strecke eine Störung gibt. [M] Oh nein! Dann verpasse ich meinen Anschlusszug. Könnten Sie mir bitte helfen? [F] Kein Problem. Wenn der Zug mehr als zwanzig Minuten Verspätung hat, dürfen Sie den nächsten ICE nehmen.",
+    "legenda": "Diálogo A2: imprevisto na estação de trem (Deutsche Bahn — 2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p3-08-dialogo-a2-viagem.mp3",
+    "bytes": 158832,
+    "keys": []
+  },
+  {
+    "id": "p4-01-genitivo-preposicoes",
+    "parte": 4,
+    "cat": "Genitivo & Preposições B1",
+    "text": "Das ist das Auto meines Vaters und die Tasche meiner Mutter. Wegen des starken Regens bleiben wir zu Hause. Trotz der hohen Kosten fahren wir in den Urlaub. Während des Studiums habe ich gearbeitet.",
+    "legenda": "Genitivo (des -(e)s / der) + wegen, trotz, während",
+    "voice": "Seraphina HD",
+    "file": "p4-01-genitivo-preposicoes.mp3",
+    "bytes": 90576,
+    "keys": [
+      "wegen des starken Regens",
+      "trotz der hohen Kosten",
+      "während des Studiums"
+    ]
+  },
+  {
+    "id": "p4-02-declinacao-adjetivos",
+    "parte": 4,
+    "cat": "Declinação de Adjetivos (Monoflexão)",
+    "text": "der gute Wein, dem guten Wein. ein guter Wein, ein gutes Buch. kalter Kaffee, frische Luft, kaltes Wasser, mit kaltem Wasser, trotz kalten Wassers.",
+    "legenda": "As 3 declinações de adjetivos (Fraca, Mista e Forte com exceção -en no Genitivo)",
+    "voice": "Florian HD",
+    "file": "p4-02-declinacao-adjetivos.mp3",
+    "bytes": 70128,
+    "keys": [
+      "der gute Wein",
+      "ein guter Wein",
+      "ein gutes Buch",
+      "kalter Kaffee",
+      "mit kaltem Wasser",
+      "kalten Wassers"
+    ]
+  },
+  {
+    "id": "p4-03-passiva-b1",
+    "parte": 4,
+    "cat": "Voz Passiva (Vorgangspassiv)",
+    "text": "Das Fahrrad wird vom Mechaniker repariert. Das Fahrrad ist repariert worden. Die Rechnung muss bezahlt werden. Dem Mitarbeiter wird geholfen.",
+    "legenda": "Passiva com werden, worden (sem ge-), modal e Dativo intacto",
+    "voice": "Seraphina HD",
+    "file": "p4-03-passiva-b1.mp3",
+    "bytes": 75024,
+    "keys": [
+      "Das Fahrrad wird vom Mechaniker repariert.",
+      "Das Fahrrad ist repariert worden.",
+      "Die Rechnung muss bezahlt werden.",
+      "Dem Mitarbeiter wird geholfen."
+    ]
+  },
+  {
+    "id": "p4-04-konjunktiv2-b1",
+    "parte": 4,
+    "cat": "Konjunktiv II Presente & Cortesia",
+    "text": "Könnten Sie mir bitte das Salz reichen? Ich hätte gern eine Auskunft. Wenn ich mehr Zeit hätte, würde ich jeden Tag Sport treiben. An deiner Stelle würde ich die Stelle annehmen.",
+    "legenda": "Konjunktiv II de cortesia e irrealis presente",
+    "voice": "Florian HD",
+    "file": "p4-04-konjunktiv2-b1.mp3",
+    "bytes": 75600,
+    "keys": [
+      "Wenn ich mehr Zeit hätte, würde ich jeden Tag Sport treiben.",
+      "An deiner Stelle würde ich die Stelle annehmen."
+    ]
+  },
+  {
+    "id": "p4-05-relativsaetze",
+    "parte": 4,
+    "cat": "Orações Relativas & da(r)-/wo(r)-",
+    "text": "Das ist der Kollege, dem ich bei der Arbeit geholfen habe. Das sind die Freunde, denen wir danken. Die Kollegin, deren Projekt gewonnen hat, kommt aus München. Worauf wartest du? Darauf!",
+    "legenda": "Relativsätze (dem, denen, deren) e pronomes preposicionais (worauf/darauf)",
+    "voice": "Seraphina HD",
+    "file": "p4-05-relativsaetze.mp3",
+    "bytes": 98928,
+    "keys": [
+      "Das ist der Kollege, dem ich bei der Arbeit geholfen habe.",
+      "Worauf wartest du? Darauf!"
+    ]
+  },
+  {
+    "id": "p4-06-conectores-b1",
+    "parte": 4,
+    "cat": "Conectores B1 & Zeitenfolge",
+    "text": "Obwohl es regnet, gehen wir spazieren. Es regnet, trotzdem gehen wir spazieren. Ich lerne Deutsch, um hier zu studieren. Ich spreche langsam, damit du alles verstehst. Nachdem ich das Studium abgeschlossen hatte, fand ich eine Stelle.",
+    "legenda": "obwohl vs. trotzdem, um…zu vs. damit, nachdem + Plusquamperfekt",
+    "voice": "Florian HD",
+    "file": "p4-06-conectores-b1.mp3",
+    "bytes": 105120,
+    "keys": [
+      "Obwohl es regnet, gehen wir spazieren.",
+      "Es regnet, trotzdem gehen wir spazieren.",
+      "Nachdem ich das Studium abgeschlossen hatte, fand ich eine Stelle."
+    ]
+  },
+  {
+    "id": "p4-07-entrevista-star-b1",
+    "parte": 4,
+    "cat": "Diálogo-modelo B1 (Entrevista STAR — 2 vozes)",
+    "text": "[F] Erzählen Sie mir bitte von einer schwierigen Situation in Ihrem letzten Projekt. [M] Gern. Kurz vor einer wichtigen Abgabe fiel unser Testserver aus. Obwohl wir unter großem Zeitdruck standen, analysierte ich zuerst die Logs und informierte das Team transparent. [F] Und was war das Ergebnis? [M] Nachdem wir den Fehler behoben hatten, konnten wir das Projekt pünktlich und ohne Qualitätsverlust übergeben.",
+    "legenda": "Entrevista de emprego B1 (método STAR em Sie — 2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p4-07-entrevista-star-b1.mp3",
+    "bytes": 164160,
+    "keys": []
+  },
+  {
+    "id": "p5-01-konjunktiv2-passado",
+    "parte": 5,
+    "cat": "Konjunktiv II Passado & Ersatzinfinitiv",
+    "text": "Hätte ich das früher gewusst, wäre ich nicht dorthin gefahren. Du hättest mich früher anrufen sollen. Es tut mir leid, weil ich den Vertrag vorher genauer hätte prüfen müssen.",
+    "legenda": "Irrealis no passado + salto obrigatório de hätte antes do duplo infinitivo",
+    "voice": "Seraphina HD",
+    "file": "p5-01-konjunktiv2-passado.mp3",
+    "bytes": 79200,
+    "keys": [
+      "Du hättest mich früher anrufen sollen.",
+      "weil ich den Vertrag vorher genauer hätte prüfen müssen"
+    ]
+  },
+  {
+    "id": "p5-02-konjunktiv1-jornalistico",
+    "parte": 5,
+    "cat": "Konjunktiv I (Discurso Indireto)",
+    "text": "Die Ministerin erklärte, die Lage sei stabil und die Regierung plane weitere Maßnahmen. Die Zeugen sagten, sie seien überrascht gewesen und hätten keine Warnung erhalten.",
+    "legenda": "Ersatzregel do Konjunktiv I (sei, plane, seien, hätten)",
+    "voice": "Florian HD",
+    "file": "p5-02-konjunktiv1-jornalistico.mp3",
+    "bytes": 67104,
+    "keys": [
+      "die Lage sei stabil",
+      "sie seien überrascht gewesen"
+    ]
+  },
+  {
+    "id": "p5-03-zustandspassiv-substitutos",
+    "parte": 5,
+    "cat": "Zustandspassiv & Substitutos da Passiva",
+    "text": "Die Tür wird um acht Uhr geöffnet. Um acht Uhr fünf ist die Tür geöffnet. Das Problem lässt sich leicht lösen. Das Formular ist bis Freitag einzureichen. Diese Lösung ist machbar.",
+    "legenda": "Vorgangspassiv vs. Zustandspassiv + sich lassen, sein+zu+Inf., -bar",
+    "voice": "Seraphina HD",
+    "file": "p5-03-zustandspassiv-substitutos.mp3",
+    "bytes": 105984,
+    "keys": [
+      "Die Tür wird um acht Uhr geöffnet.",
+      "Um acht Uhr fünf ist die Tür geöffnet.",
+      "Das Problem lässt sich leicht lösen.",
+      "Das Formular ist bis Freitag einzureichen."
+    ]
+  },
+  {
+    "id": "p5-04-partizipien-gerundiv",
+    "parte": 5,
+    "cat": "Partizip I, II & Gerundivo",
+    "text": "die steigenden Preise. die gestiegenen Preise. das gelesene Buch. die zu lösende Aufgabe. die einzureichenden Unterlagen. die von unserem Team erhobenen Daten.",
+    "legenda": "Atributos participiais e Klammer-Strategie",
+    "voice": "Florian HD",
+    "file": "p5-04-partizipien-gerundiv.mp3",
+    "bytes": 86400,
+    "keys": [
+      "die steigenden Preise",
+      "die gestiegenen Preise",
+      "die zu lösende Aufgabe",
+      "die einzureichenden Unterlagen",
+      "die von unserem Team erhobenen Daten"
+    ]
+  },
+  {
+    "id": "p5-05-modalpartikeln-b2",
+    "parte": 5,
+    "cat": "Modalpartikeln Essenciais (B2)",
+    "text": "Komm doch mal vorbei! Das ist ja eine tolle Überraschung! Das ist eben so. Was machst du denn eigentlich hier? Er wird wohl noch im Büro sein. Das schaffst du schon!",
+    "legenda": "As 8 Modalpartikeln átonas no Mittelfeld (doch, mal, ja, eben, denn, eigentlich, wohl, schon)",
+    "voice": "Seraphina HD",
+    "file": "p5-05-modalpartikeln-b2.mp3",
+    "bytes": 88272,
+    "keys": [
+      "Komm doch mal vorbei!",
+      "Das schaffst du schon!"
+    ]
+  },
+  {
+    "id": "p5-06-prefixos-ambiguos",
+    "parte": 5,
+    "cat": "Prefixos Ambíguos (Pares de Acento!)",
+    "text": "Die Fähre setzt die Autos über. Sie hat übergesetzt. — Ich übersetze den Text. Ich habe ihn übersetzt. — Er fährt das Schild um. — Wir umfahren den Stau.",
+    "legenda": "Acento muda o sentido: ˈübersetzen vs. überˈsetzen · ˈumfahren vs. umˈfahren",
+    "voice": "Florian HD",
+    "file": "p5-06-prefixos-ambiguos.mp3",
+    "bytes": 80784,
+    "keys": [
+      "übersetzen",
+      "umfahren",
+      "hat übergesetzt",
+      "hat übersetzt",
+      "hat umgefahren",
+      "hat umfahren"
+    ]
+  },
+  {
+    "id": "p5-07-fvg-nominalstil-b2",
+    "parte": 5,
+    "cat": "Funktionsverbgefüge & Nominalstil",
+    "text": "eine Entscheidung treffen, eine Frage stellen, Kritik an etwas üben, zur Verfügung stehen, in Anspruch nehmen, in Betracht ziehen.",
+    "legenda": "6 FVG essenciais do B2 + Nominalstil",
+    "voice": "Seraphina HD",
+    "file": "p5-07-fvg-nominalstil-b2.mp3",
+    "bytes": 59328,
+    "keys": [
+      "eine Entscheidung treffen",
+      "eine Frage stellen",
+      "Kritik üben",
+      "zur Verfügung stehen",
+      "in Anspruch nehmen",
+      "in Betracht ziehen"
+    ]
+  },
+  {
+    "id": "p5-08-dialogo-b2-reuniao",
+    "parte": 5,
+    "cat": "Diálogo-modelo B2 (2 vozes)",
+    "text": "[F] Einerseits spart mobiles Arbeiten viel Pendelzeit, andererseits klagen manche Teams über weniger spontanen Austausch. [M] Das stimmt ja schon, aber je klarer unsere Spielregeln sind, desto besser funktioniert hybride Zusammenarbeit. [F] Guter Punkt. Wir sollten also sowohl feste Bürotage als auch ruhige Fokuszeiten in Betracht ziehen.",
+    "legenda": "Diálogo B2: argumentação profissional com conectores duplos e Modalpartikeln (2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p5-08-dialogo-b2-reuniao.mp3",
+    "bytes": 144720,
+    "keys": []
+  },
+  {
+    "id": "p6-01-linksattribut-c1",
+    "parte": 6,
+    "cat": "Linksattribute Complexos (C1)",
+    "text": "Aufgrund der infolge der jüngsten Haushaltsdebatte von den zuständigen Fachministerien kurzfristig zu erarbeitenden Sparmaßnahmen muss der Entwurf verschoben werden.",
+    "legenda": "Leitura em ritmo nativo de um Linksattribut longo com Gerundivo",
+    "voice": "Florian HD",
+    "file": "p6-01-linksattribut-c1.mp3",
+    "bytes": 60624,
+    "keys": [
+      "die zwingend einzuhaltenden Fristen"
+    ]
+  },
+  {
+    "id": "p6-02-nominalstil-preposicoes-c1",
+    "parte": 6,
+    "cat": "Nominalstil & Preposições C1",
+    "text": "Aufgrund der starken Kürzung der Subventionen durch die Regierung. Mangels Beweisen wurde das Verfahren eingestellt. Einer aktuellen Studie zufolge steigen die Ausgaben. Angesichts der steigenden Kosten handeln wir sofort.",
+    "legenda": "Evitando duplo genitivo + mangels (Dativersatz), zufolge (posposto) e angesichts",
+    "voice": "Seraphina HD",
+    "file": "p6-02-nominalstil-preposicoes-c1.mp3",
+    "bytes": 101664,
+    "keys": [
+      "mangels Beweisen",
+      "Einer aktuellen Studie zufolge",
+      "angesichts der steigenden Kosten"
+    ]
+  },
+  {
+    "id": "p6-03-modais-subjetivos",
+    "parte": 6,
+    "cat": "Modais Subjetivos & Evidencialidade",
+    "text": "Er muss das gewusst haben. Die Kosten dürften weiter steigen. Sie kann das Dokument nicht unterschrieben haben. Der Konzern soll Milliardenverluste verzeichnen. Der Zeuge will den Unfall nicht gesehen haben.",
+    "legenda": "Escala epistêmica (muss, dürfte, kann nicht) + sollen (terceiros) vs. wollen (ceticismo)",
+    "voice": "Florian HD",
+    "file": "p6-03-modais-subjetivos.mp3",
+    "bytes": 88992,
+    "keys": [
+      "Er muss das gewusst haben.",
+      "Die Kosten dürften steigen.",
+      "Der Konzern soll Milliardenverluste verzeichnen.",
+      "Der Zeuge will den Unfall nicht gesehen haben."
+    ]
+  },
+  {
+    "id": "p6-04-futur2-c1",
+    "parte": 6,
+    "cat": "Futur II (Epistêmico & Temporal)",
+    "text": "Er wird wohl den Zug verpasst haben. Bis Freitag werde ich den Abschlussbericht fertiggestellt haben. Der Vertrag dürfte bereits unterzeichnet worden sein.",
+    "legenda": "Futur II epistêmico (~75%) vs. temporal concluído + Infinitiv II Passiv",
+    "voice": "Seraphina HD",
+    "file": "p6-04-futur2-c1.mp3",
+    "bytes": 68256,
+    "keys": [
+      "Er wird wohl den Zug verpasst haben.",
+      "Bis Freitag werde ich den Abschlussbericht fertiggestellt haben."
+    ]
+  },
+  {
+    "id": "p6-05-modalpartikeln-combinadas",
+    "parte": 6,
+    "cat": "Modalpartikeln Combinadas (C1)",
+    "text": "Sag doch mal ehrlich! Das kann ja wohl nicht wahr sein! Was soll das denn eigentlich bedeuten? Mach das bloß nicht! Probier es doch ruhig einmal aus!",
+    "legenda": "Combinações fixas de Thurmair (doch mal, ja wohl, denn eigentlich, bloß nicht, doch ruhig)",
+    "voice": "Florian HD",
+    "file": "p6-05-modalpartikeln-combinadas.mp3",
+    "bytes": 74448,
+    "keys": [
+      "Sag doch mal ehrlich!",
+      "Das kann ja wohl nicht wahr sein!",
+      "Mach das bloß nicht!",
+      "Probier es doch ruhig einmal aus!"
+    ]
+  },
+  {
+    "id": "p6-06-acento-cognatos-c1",
+    "parte": 6,
+    "cat": "Prosódia & Cognatos Greco-Latinos C1",
+    "text": "das Projekt, die Projekte. wohingegen. die Analyse, analysieren. die Demokratie, die Ökonomie, die Bürokratie, die Methodik, die Systematik.",
+    "legenda": "Acento tônico alemão em cognatos (ProJEKT, wohinGEgen, AnaLYse, ÖkonoMIE)",
+    "voice": "Seraphina HD",
+    "file": "p6-06-acento-cognatos-c1.mp3",
+    "bytes": 86400,
+    "keys": [
+      "wohingegen",
+      "das Projekt",
+      "die Analyse",
+      "die Ökonomie",
+      "die Methodik"
+    ]
+  },
+  {
+    "id": "p6-07-fvg-c1",
+    "parte": 6,
+    "cat": "Funktionsverbgefüge C1",
+    "text": "Den demografischen Veränderungen Rechnung tragen. Zu dem Entwurf Stellung nehmen. Eine Einigung erzielen. Das Gesetz tritt im Januar in Kraft. Die Verhandlungen gerieten ins Stocken.",
+    "legenda": "FVG analíticos C1 com regência exata",
+    "voice": "Florian HD",
+    "file": "p6-07-fvg-c1.mp3",
+    "bytes": 84384,
+    "keys": [
+      "Rechnung tragen",
+      "Stellung nehmen",
+      "eine Einigung erzielen",
+      "in Kraft treten",
+      "ins Stocken geraten"
+    ]
+  },
+  {
+    "id": "p6-08-seminario-c1",
+    "parte": 6,
+    "cat": "Diálogo-modelo C1 (Seminário — 2 vozes)",
+    "text": "[F] Ihr Ansatz ist zwar methodisch überzeugend, lässt allerdings die langfristigen Verteilungseffekte weitgehend außer Acht. [M] Das ist ein sehr berechtigter Einwand. Gleichwohl legen die bisherigen empirischen Befunde nahe, dass eine schrittweise Einführung die Risiken deutlich abfedert.",
+    "legenda": "Seminário universitário em Freiburg (C1 — 2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p6-08-seminario-c1.mp3",
+    "bytes": 112176,
+    "keys": []
+  },
+  {
+    "id": "p7-01-weiterfuehrende-v1",
+    "parte": 7,
+    "cat": "Sintaxe Elevada C2 (Weiterführend & V1)",
+    "text": "Die Gegenseite hat den Termin zweimal verschoben, woraus sich erhebliche Zweifel ergeben. Hätte man frühzeitig gegengesteuert, so ließe sich die Finanzierungslücke heute vermeiden. Mag das Verfahren auch noch so umständlich erscheinen, es garantiert Rechtssicherheit.",
+    "legenda": "Weiterführender Nebensatz (woraus) + condicional e concessiva V1 sem conjunção",
+    "voice": "Seraphina HD",
+    "file": "p7-01-weiterfuehrende-v1.mp3",
+    "bytes": 116784,
+    "keys": [
+      "Hätte man frühzeitig gegengesteuert, so ließe sich die Finanzierungslücke heute vermeiden."
+    ]
+  },
+  {
+    "id": "p7-02-sei-es-zeugma",
+    "parte": 7,
+    "cat": "V1 Concessiva, Zeugma & Aposição",
+    "text": "Das Projekt stockt, sei es, dass die Mittel fehlen, sei es, dass der politische Wille erlahmt ist. Sie brach ihr Schweigen und zugleich den Besucherrekord. Ich habe es ihm als Erstem anvertraut.",
+    "legenda": "sei es, dass… · Zeugma · aposição dativa als Erstem",
+    "voice": "Florian HD",
+    "file": "p7-02-sei-es-zeugma.mp3",
+    "bytes": 79488,
+    "keys": [
+      "Ich habe es ihm als Erstem anvertraut."
+    ]
+  },
+  {
+    "id": "p7-03-phraseologismen",
+    "parte": 7,
+    "cat": "Phraseologismen & Zwillingsformeln",
+    "text": "klipp und klar. gang und gäbe. Hals über Kopf. null und nichtig. auf Schritt und Tritt. Für diese Zahlen würde ich nicht die Hand ins Feuer legen. Wir dürfen nicht länger den Kopf in den Sand stecken.",
+    "legenda": "Binômios irreversíveis e somatismos C2",
+    "voice": "Seraphina HD",
+    "file": "p7-03-phraseologismen.mp3",
+    "bytes": 111600,
+    "keys": [
+      "klipp und klar",
+      "gang und gäbe",
+      "Hals über Kopf",
+      "null und nichtig",
+      "auf Schritt und Tritt"
+    ]
+  },
+  {
+    "id": "p7-04-gefluegelte-worte",
+    "parte": 7,
+    "cat": "Geflügelte Worte (Bildungssprache)",
+    "text": "Das also ist des Pudels Kern. Ein roter Faden zieht sich durch den gesamten Essay. Das gleicht der Quadratur des Kreises. Mit diesem Schritt hat die Regierung den Rubikon überschritten. Das hieße Eulen nach Athen tragen.",
+    "legenda": "Alusões literárias e clássicas da Bildungssprache",
+    "voice": "Florian HD",
+    "file": "p7-04-gefluegelte-worte.mp3",
+    "bytes": 94752,
+    "keys": [
+      "des Pudels Kern",
+      "der rote Faden",
+      "die Quadratur des Kreises",
+      "den Rubikon überschreiten",
+      "Eulen nach Athen tragen"
+    ]
+  },
+  {
+    "id": "p7-05-estrangeirismos-1-5",
+    "parte": 7,
+    "cat": "Estrangeirismos Cultos Duden (1–5)",
+    "text": "das Budget. das Detail. das Engagement. das Chanson. die Recherche.",
+    "legenda": "Pronúncia padrão alemã (Duden): Budget, Detail, Engagement, Chanson, Recherche",
+    "voice": "Seraphina HD",
+    "file": "p7-05-estrangeirismos-1-5.mp3",
+    "bytes": 54000,
+    "keys": [
+      "das Budget",
+      "das Detail",
+      "das Engagement",
+      "das Chanson",
+      "die Recherche"
+    ]
+  },
+  {
+    "id": "p7-06-estrangeirismos-6-10",
+    "parte": 7,
+    "cat": "Estrangeirismos Cultos Duden (6–10)",
+    "text": "das Niveau, die Niveaus. die Renaissance. das Klischee. das Plädoyer. das Ressentiment.",
+    "legenda": "Pronúncia padrão alemã (Duden): Niveau, Renaissance, Klischee, Plädoyer, Ressentiment",
+    "voice": "Florian HD",
+    "file": "p7-06-estrangeirismos-6-10.mp3",
+    "bytes": 57312,
+    "keys": [
+      "das Niveau",
+      "die Renaissance",
+      "das Klischee",
+      "das Plädoyer",
+      "das Ressentiment"
+    ]
+  },
+  {
+    "id": "p7-07-keineswegs-handlungsstrang",
+    "parte": 7,
+    "cat": "Léxico Culto & Marcadores C2",
+    "text": "keineswegs. beileibe nicht. mitnichten. gleichsam. nichtsdestoweniger. der Handlungsstrang. der Trugschluss. die Rechtssicherheit. die Sachlichkeit. die Streitkultur.",
+    "legenda": "Pronúncia exata de keineswegs, Handlungsstrang e Kulturbegriffe",
+    "voice": "Seraphina HD",
+    "file": "p7-07-keineswegs-handlungsstrang.mp3",
+    "bytes": 117648,
+    "keys": [
+      "keineswegs",
+      "beileibe",
+      "mitnichten",
+      "gleichsam",
+      "nichtsdestoweniger",
+      "der Handlungsstrang",
+      "die Sachlichkeit",
+      "die Streitkultur"
+    ]
+  },
+  {
+    "id": "p7-08-prosodia-c2",
+    "parte": 7,
+    "cat": "Prosódia Discursiva & Kontrastakzent",
+    "text": "Obwohl die Studie methodisch umstritten ist, liefert sie wertvolle Hinweise. — Ich habe den Entwurf nicht genehmigt. — Die Daten sind keineswegs eindeutig; gleichwohl verdienen sie eine sorgfältige Prüfung.",
+    "legenda": "Curva suspensa ↗ antes da vírgula + queda conclusiva ↘",
+    "voice": "Florian HD",
+    "file": "p7-08-prosodia-c2.mp3",
+    "bytes": 80640,
+    "keys": [
+      "Obwohl die Studie methodisch umstritten ist, liefert sie wertvolle Hinweise."
+    ]
+  },
+  {
+    "id": "p7-09-dialogo-c2-negociacao",
+    "parte": 7,
+    "cat": "Diálogo-modelo C2 (Negociação Executiva — 2 vozes)",
+    "text": "[F] Herr Doktor Almeida, Ihr Gutachten liest sich überaus ambitioniert. Manche im Aufsichtsrat würden, gelinde gesagt, sogar von einem kühnen Entwurf sprechen. [M] Diesen Einwand greife ich gern auf, Frau Doktor Krauss, zumal er exakt den wunden Punkt trifft. Hätten wir die Strukturreform bereits vor drei Jahren eingeleitet, so stünden wir heute nicht unter diesem enormen Kostendruck. [F] Dem mag man schwerlich widersprechen. Lassen Sie uns daher eine gestufte Umsetzung prüfen.",
+    "legenda": "Diálogo C2: negociação executiva (Dr. Krauss & Dr. Almeida — 2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p7-09-dialogo-c2-negociacao.mp3",
+    "bytes": 202032,
+    "keys": []
+  },
+  {
+    "id": "p8-01-vocabulario-ti-1",
+    "parte": 8,
+    "cat": "TI Básico — Núcleo & Artigos",
+    "text": "die Schnittstelle, die Schnittstellen. die Datenbank, die Datenbanken. der Server, die Server. der Rechner. der Arbeitsspeicher. die Datei, die Dateien. das Verzeichnis. der Quellcode.",
+    "legenda": "Substantivos essenciais de arquitetura, dados e SO com artigo e plural",
+    "voice": "Seraphina HD",
+    "file": "p8-01-vocabulario-ti-1.mp3",
+    "bytes": 117072,
+    "keys": [
+      "die Schnittstelle",
+      "die Datenbank",
+      "der Server",
+      "der Rechner",
+      "die Datei",
+      "das Verzeichnis",
+      "der Quellcode"
+    ]
+  },
+  {
+    "id": "p8-02-vocabulario-ti-2",
+    "parte": 8,
+    "cat": "TI Básico — Acesso, Segurança & DSGVO",
+    "text": "die Berechtigung. der Zugriff. die Fehlermeldung. die Störung. der Ausfall. die Wartung. das Wartungsfenster. die Verschlüsselung. der Datenschutz. die Datensicherheit. die Datensicherung. die Verfügbarkeit.",
+    "legenda": "Segurança, acesso, incidentes e tríade BSI (com artigo)",
+    "voice": "Florian HD",
+    "file": "p8-02-vocabulario-ti-2.mp3",
+    "bytes": 127440,
+    "keys": [
+      "die Berechtigung",
+      "der Zugriff",
+      "die Fehlermeldung",
+      "die Störung",
+      "die Wartung",
+      "die Verschlüsselung",
+      "der Datenschutz",
+      "die Verfügbarkeit"
+    ]
+  },
+  {
+    "id": "p8-03-anglicismos-ti",
+    "parte": 8,
+    "cat": "TI Básico — Anglicismos & Partizip II",
+    "text": "Ich habe den Bug gefixt. Hast du den Branch schon gepusht? Wir haben das Problem zwei Stunden lang debuggt. Der Pull-Request wurde gemergt. Eine upgedatete Software. Den Server neu starten. Die Datei herunterladen.",
+    "legenda": "Morfologia real de TI (gefixt, gepusht, debuggt, gemergt, upgedatet, neu starten)",
+    "voice": "Seraphina HD",
+    "file": "p8-03-anglicismos-ti.mp3",
+    "bytes": 122256,
+    "keys": [
+      "gefixt",
+      "gepusht",
+      "debuggt",
+      "gemergt",
+      "upgedatet",
+      "neu starten",
+      "herunterladen"
+    ]
+  },
+  {
+    "id": "p8-04-erros-sistema",
+    "parte": 8,
+    "cat": "TI Básico — Mensagens de Erro & Krankmeldung",
+    "text": "Zugriff verweigert. Verbindung fehlgeschlagen. Zeitüberschreitung. Datei nicht gefunden. — Guten Morgen Frau Becker, leider muss ich mich heute krankmelden. Die elektronische Arbeitsunfähigkeitsbescheinigung liegt über meine Krankenkasse zum Abruf bereit.",
+    "legenda": "Erros telegráficos + Krankmeldung formal com eAU (§ 5 EFZG)",
+    "voice": "Florian HD",
+    "file": "p8-04-erros-sistema.mp3",
+    "bytes": 113616,
+    "keys": [
+      "Zugriff verweigert",
+      "Verbindung fehlgeschlagen",
+      "Zeitüberschreitung",
+      "Datei nicht gefunden"
+    ]
+  },
+  {
+    "id": "p8-05-onboarding-ti",
+    "parte": 8,
+    "cat": "TI Básico — Diálogo Onboarding (2 vozes)",
+    "text": "[F] Moin Rafael! Herzlich willkommen im Team! Hast du deinen VPN-Zugang schon getestet? [M] Hi Katrin! Beim VPN bekomme ich immer die Fehlermeldung: Anmeldung fehlgeschlagen. [F] Aha, typisches Onboarding-Problem! Beim VPN musst du den Benutzernamen ohne die Domain eingeben, nur dein kurzes Kürzel. [M] Moment… ja! Jetzt steht hier Verbunden. Perfekt, danke dir!",
+    "legenda": "Diálogo TI Básico: Onboarding em Hamburgo (Katrin & Rafael — 2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p8-05-onboarding-ti.mp3",
+    "bytes": 191520,
+    "keys": []
+  },
+  {
+    "id": "p8-06-daily-code-review",
+    "parte": 8,
+    "cat": "TI Intermediário — Daily & Code Review",
+    "text": "Gestern habe ich Ticket vierhundertzwölf abgeschlossen. Heute arbeite ich an der API-Validierung. Ich bin aktuell blockiert, weil mir noch die Schreibberechtigung fehlt. — Blocker: Könnten wir hier mal einen Null-Check ergänzen? — Frage: Wäre es eventuell klarer, die Logik in eine eigene Methode auszulagern?",
+    "legenda": "Daily Stand-up + Code Review construtivo (Blocker/Frage + Konjunktiv II)",
+    "voice": "Seraphina HD",
+    "file": "p8-06-daily-code-review.mp3",
+    "bytes": 142704,
+    "keys": [
+      "Könnten wir dafür bitte ein Prepared Statement verwenden?"
+    ]
+  },
+  {
+    "id": "p8-07-live-coding",
+    "parte": 8,
+    "cat": "TI Intermediário — Live Coding (Lautes Denken)",
+    "text": "Bevor ich mit dem Code anfange, möchte ich kurz sicherstellen, ob ich die Aufgabe richtig verstanden habe. Als ersten naiven Ansatz könnte man zwei verschachtelte Schleifen verwenden. Um das auf O von n zu optimieren, würde ich eine HashMap nutzen.",
+    "legenda": "Pensar em voz alta (Lautes Denken) em entrevista técnica alemã",
+    "voice": "Florian HD",
+    "file": "p8-07-live-coding.mp3",
+    "bytes": 96480,
+    "keys": [
+      "Lautes Denken",
+      "die Laufzeitkomplexität",
+      "die technischen Schulden"
+    ]
+  },
+  {
+    "id": "p8-08-adr-sre-tekom",
+    "parte": 8,
+    "cat": "TI Avançado — ADR, SRE, BSI/DSGVO & tekom",
+    "text": "Das Lastenheft definiert das Was, das Pflichtenheft das Wie. Der Dienst lässt sich horizontal skalieren. Die Datentrennung ist zwingend zu gewährleisten. Wir nehmen eine leicht erhöhte Latenz in Kauf, um den Anforderungen der DSGVO Rechnung zu tragen. Vor dem Go-Live ist eine Risikoanalyse nach BSI-Standard zweihundert drei erforderlich.",
+    "legenda": "DIN 69901-5, ADR em C1 (sich lassen / sein+zu / FVG) e conformidade BSI/DSGVO",
+    "voice": "Seraphina HD",
+    "file": "p8-08-adr-sre-tekom.mp3",
+    "bytes": 157392,
+    "keys": [
+      "Das Lastenheft definiert das Was, das Pflichtenheft das Wie.",
+      "Der Dienst lässt sich dadurch horizontal skalieren."
+    ]
+  },
+  {
+    "id": "p8-09-dialogo-ti-adr-cto",
+    "parte": 8,
+    "cat": "TI Avançado — Revisão de ADR com CTO (2 vozes)",
+    "text": "[M] Um unsere SLA-Verfügbarkeit von neunundneunzig Komma neun fünf Prozent nachhaltig zu gewährleisten, schlage ich vor, beide Dienste über einen verwalteten Kafka-Cluster in Frankfurt zu entkoppeln. [F] Interessante Abwägung. Wie sieht es dabei mit der DSGVO und unserem BSI-IT-Grundschutz-Audit aus? [M] Der Anbieter stellt einen standardisierten AV-Vertrag nach Artikel achtundzwanzig DSGVO bereit, und personenbezogene Daten werden nur über pseudonyme IDs referenziert. [F] Überzeugend kalkuliert. Aus Risikosicht halte ich Option zwei für die verantwortungsvollere Entscheidung.",
+    "legenda": "Diálogo TI Avançado: defesa de ADR e negociação com CTO em Munique (2 vozes)",
+    "voice": "Diálogo HD · Seraphina & Florian",
+    "file": "p8-09-dialogo-ti-adr-cto.mp3",
+    "bytes": 234000,
+    "keys": []
+  }
+]
