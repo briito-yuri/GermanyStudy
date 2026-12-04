@@ -1,0 +1,54 @@
+# LanguageStudy
+
+[English](README.md) | [Português](README.pt.md) | [Deutsch](README.de.md) | **Français**
+
+Plateforme personnelle d'étude pour l'**allemand** (Pré-A1 à C2, avec parcours de vocabulaire technique informatique, audios HD et exercices) et l'**anglais britannique** (Pré-A1 à C2), publiée en site statique.
+
+**Accès en ligne :** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
+
+## Pourquoi j'ai créé ce projet
+
+J'avais besoin d'un support personnel, sans distractions, sans compte ni paywall, pour apprendre l'allemand de zéro jusqu'au niveau C2 (y compris le vocabulaire technique IT) et réviser l'anglais britannique au même endroit, aussi bien sur mobile que sur ordinateur.
+
+Auparavant, les deux supports vivaient dans deux dépôts séparés (`GermanyStudy` et `EnglishStudy`). Les réunir dans un seul hub permet de passer rapidement d'une langue à l'autre, de garder un thème clair/sombre synchronisé et de reprendre la dernière langue consultée.
+
+## Choix techniques
+
+- **Site statique sans étape de build :** HTML, CSS et JavaScript natifs servis directement sur GitHub Pages avec un fichier `.nojekyll`, sans bundler ni dépendances externes.
+- **Polices intégrées pour le mode hors ligne :** Les polices du guide allemand V10 sont embarquées en `@font-face` (`woff2` en base64) afin que la mise en page reste lisible même sans connexion internet.
+- **Chemins 100 % relatifs :** Tous les liens et ressources pointent en relatif vers `alemao/`, `alemao/audios/`, `alemao/exercicios/` et `ingles/`, assurant un fonctionnement fiable sur les sous-chemins GitHub Pages comme en local.
+- **Contenu complet V10 conservé :** Regroupe 78 pistes audio MP3 HD (`manifesto.json`), 470 clips de prononciation (`palavras-hd.json`) et 20 pages d'exercices et corrigés commentés (10 fiches + 10 corrigés) structurés selon le modèle V10 en 3 zones (Comprendre, Visualiser, Tester), aux côtés du manuel complet d'anglais britannique.
+- **État partagé via `localStorage` :** Synchronise le thème clair/sombre entre le hub et les guides (`tema-v10` et `tema`) et mémorise la dernière langue ouverte (`ultimo-idioma-estudo`) pour afficher une barre de reprise rapide sur l'accueil.
+
+## Structure du projet
+
+```text
+LanguageStudy/
+├── index.html                  # Accueil avec cartes de langues, synchronisation du thème et reprise
+├── .nojekyll                   # Désactive Jekyll sur GitHub Pages
+├── alemao/
+│   ├── index.html              # Guide complet d'allemand (Pré-A1 à C2 + IT, modèle V10)
+│   ├── audios/
+│   │   ├── manifesto.json      # Index des 78 pistes MP3 HD
+│   │   ├── palavras-hd.json    # 470 clips de prononciation
+│   │   └── *.mp3               # 78 fichiers MP3
+│   └── exercicios/
+│       ├── index.html          # Sommaire des exercices
+│       ├── lista-parte*.html   # 10 listes d'exercices
+│       └── gabarito-parte*.html# 10 corrigés commentés
+└── ingles/
+    └── index.html              # Manuel complet d'anglais britannique (Pré-A1 à C2)
+```
+
+## Accéder en ligne et exécuter en local
+
+- **En ligne :** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
+- **En local :** Cloner le dépôt et lancer un serveur HTTP local pour que le navigateur puisse charger les manifestes JSON audio sans blocage :
+
+```bash
+git clone https://github.com/briito-yuri/LanguageStudy.git
+cd LanguageStudy
+python3 -m http.server 8000
+```
+
+Ouvrir ensuite `http://localhost:8000` dans le navigateur.
