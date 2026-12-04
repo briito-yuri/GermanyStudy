@@ -6,6 +6,14 @@ Plateforme personnelle d'étude pour l'**allemand** (Pré-A1 à C2, avec parcour
 
 **Accès en ligne :** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
 
+## Aperçu
+
+![Hub LanguageStudy avec cartes Allemand V10 et Anglais britannique en thème sombre](docs/images/hub-dark.png)
+*Hub unifié de langues donnant un accès direct à l'allemand (V10) et à l'anglais britannique en thème sombre.*
+
+![Guide d'allemand Pré-A1 à C2 dans la mise en page V10 en trois zones](docs/images/alemao-v10.png)
+*Guide d'allemand du Pré-A1 au C2 dans la mise en page V10 en trois zones avec tiroir audio et exercices.*
+
 ## Pourquoi j'ai créé ce projet
 
 J'avais besoin d'un support personnel, sans distractions, sans compte ni paywall, pour apprendre l'allemand de zéro jusqu'au niveau C2 (y compris le vocabulaire technique IT) et réviser l'anglais britannique au même endroit, aussi bien sur mobile que sur ordinateur.

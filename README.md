@@ -6,6 +6,14 @@ Personal study hub for **German** (Pre-A1 to C2, plus an IT vocabulary track wit
 
 **Live site:** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
 
+## Preview
+
+![LanguageStudy hub with German V10 and British English cards in dark theme](docs/images/hub-dark.png)
+*Unified language hub with German (V10) and British English entry cards in dark theme.*
+
+![German Pre-A1 to C2 guide in the V10 three-zone layout](docs/images/alemao-v10.png)
+*German Pre-A1 to C2 guide using the V10 three-zone layout with audio drawer and exercises.*
+
 ## Why I built this
 
 I wanted my own study material without distractions, logins, or paywalls to learn German from scratch up to C2 (including technical IT vocabulary) and review British English in the same place, working cleanly on both phone and desktop.

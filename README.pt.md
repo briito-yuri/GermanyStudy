@@ -6,6 +6,14 @@ Central pessoal de estudo de **Alemão** (Pré-A1 ao C2, incluindo trilha de voc
 
 **Acesse online:** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
 
+## Prévia
+
+![Hub do LanguageStudy com cartões de Alemão V10 e Inglês Britânico no tema escuro](docs/images/hub-dark.png)
+*Hub unificado de idiomas com acesso direto para Alemão (V10) e Inglês Britânico no tema escuro.*
+
+![Guia de Alemão do Pré-A1 ao C2 no layout V10 em três zonas](docs/images/alemao-v10.png)
+*Guia de alemão do Pré-A1 ao C2 no layout V10 em três zonas com painel de áudios e exercícios.*
+
 ## Por que eu fiz este projeto
 
 Eu precisava de um material próprio, sem distrações, cadastro ou paywall, para estudar alemão do zero ao C2 (incluindo vocabulário técnico de TI) e revisar inglês britânico no mesmo lugar, funcionando bem tanto no celular quanto no computador.

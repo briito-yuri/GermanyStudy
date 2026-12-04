@@ -6,6 +6,14 @@ Persönlicher Lern-Hub für **Deutsch** (Vor-A1 bis C2, inklusive IT-Fachvokabul
 
 **Online aufrufen:** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
 
+## Vorschau
+
+![LanguageStudy-Hub mit Karten für Deutsch V10 und Britisches Englisch im dunklen Design](docs/images/hub-dark.png)
+*Gemeinsamer Sprach-Hub mit direktem Einstieg zu Deutsch (V10) und Britischem Englisch im dunklen Design.*
+
+![Deutsch-Leitfaden Vor-A1 bis C2 im dreiteiligen V10-Layout](docs/images/alemao-v10.png)
+*Deutsch-Leitfaden von Vor-A1 bis C2 im dreiteiligen V10-Layout mit Audioleiste und Übungen.*
+
 ## Warum ich dieses Projekt gebaut habe
 
 Ich brauchte eigenes Lernmaterial ohne Ablenkung, Anmeldung oder Paywall, um Deutsch von Grund auf bis C2 (einschließlich technischem IT-Vokabular) zu lernen und Britisches Englisch am selben Ort zu wiederholen — zuverlässig auf dem Smartphone wie am Desktop.
